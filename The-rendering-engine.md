@@ -1,4 +1,4 @@
-
+Tìm hiểu về các bước mà Rendering Engine xử lý 1 trang web để hiển thị lên trình duyệt.
 
 ## Bước 1: Parsing HTML & CSS
 ![Flow of rendering engine](https://viblo.asia/uploads/34353051-27b9-4389-ab03-945c1167bd6b.png)
